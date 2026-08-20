@@ -1,0 +1,214 @@
+/* ==========================================================================
+   German Learning RPG MVP - Shop & Catalog Styles (shop.css)
+   ========================================================================== */
+
+.shop-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Shop Header */
+.shop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.shop-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.shop-subtitle {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.shop-balance-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  box-shadow: var(--shadow-gold);
+  border-radius: var(--radius-md);
+  padding: 0.6rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.balance-label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.balance-amount {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-gold);
+}
+
+/* Category Filter Tabs */
+.shop-category-tabs {
+  display: flex;
+  gap: 0.6rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.btn-category {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--color-text-subtle);
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.btn-category:hover {
+  background: var(--bg-card-hover);
+  color: var(--color-text);
+  border-color: var(--border-light);
+}
+
+.btn-category.active {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--color-gold);
+  border-color: rgba(245, 158, 11, 0.4);
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.15);
+}
+
+/* Shop Product Grid */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.shop-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.shop-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-gold);
+}
+
+.shop-card.card-owned {
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.shop-card-badge {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.badge-cat {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.badge-owned {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-emerald);
+  background: rgba(16, 185, 129, 0.15);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+}
+
+.shop-card-preview {
+  height: 90px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.shop-item-emoji {
+  font-size: 3.25rem;
+  line-height: 1;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+.shop-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.item-name-german {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1.25;
+}
+
+.item-name-english {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  display: block;
+}
+
+.item-description-german {
+  font-size: 0.8rem;
+  color: var(--color-text-subtle);
+  line-height: 1.35;
+}
+
+/* Card Footer & Action Buttons */
+.shop-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 0.85rem;
+}
+
+.item-price-tag {
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--color-gold);
+}
+
+.item-btn-group {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.btn-owned {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--color-emerald);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  cursor: pointer;
+}
+
+.btn-owned:hover {
+  background: rgba(16, 185, 129, 0.25);
+}

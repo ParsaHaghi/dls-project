@@ -1,0 +1,1681 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "targetLevel": "A1",
+    "language": "de-DE",
+    "title": "German A1 Learning RPG Content Database",
+    "description": "Comprehensive A1 CEFR German learning curriculum featuring thematic vocabulary catalogs, foundational grammar rules, and interactive situational RPG combat scenarios."
+  },
+  "vocabulary": [
+    {
+      "id": "vocab_hallo",
+      "german": "hallo",
+      "english": "hello",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Hallo, wie geht es dir?",
+      "sampleSentenceEnglish": "Hello, how are you?",
+      "hint": "Universal informal greeting used throughout Germany, Austria, and Switzerland.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_guten_tag",
+      "german": "Guten Tag",
+      "english": "Good day / Hello",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Guten Tag, Herr Müller!",
+      "sampleSentenceEnglish": "Good day, Mr. Müller!",
+      "hint": "Formal greeting used during daytime hours (around 11:00 - 18:00).",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_guten_morgen",
+      "german": "Guten Morgen",
+      "english": "Good morning",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Guten Morgen, Frau Schmidt!",
+      "sampleSentenceEnglish": "Good morning, Mrs. Schmidt!",
+      "hint": "Formal and informal morning greeting used until around 11:00.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_guten_abend",
+      "german": "Guten Abend",
+      "english": "Good evening",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Guten Abend, meine Damen und Herren.",
+      "sampleSentenceEnglish": "Good evening, ladies and gentlemen.",
+      "hint": "Greeting used in the evening from approximately 18:00 onwards.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_auf_wiedersehen",
+      "german": "Auf Wiedersehen",
+      "english": "Goodbye (formal)",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Auf Wiedersehen und schönen Tag noch!",
+      "sampleSentenceEnglish": "Goodbye and have a nice day!",
+      "hint": "Literally: 'Until we see each other again'. Formal farewell.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_tschuess",
+      "german": "Tschüss",
+      "english": "Bye (informal)",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Tschüss, bis morgen!",
+      "sampleSentenceEnglish": "Bye, see you tomorrow!",
+      "hint": "Most common informal farewell among friends, family, and peers.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_danke",
+      "german": "Danke",
+      "english": "Thank you",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Vielen Dank für Ihre Hilfe!",
+      "sampleSentenceEnglish": "Thank you very much for your help!",
+      "hint": "Express gratitude. Can be expanded to 'Danke schön' or 'Vielen Dank'.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_bitte",
+      "german": "Bitte",
+      "english": "Please / You're welcome",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Einen Kaffee, bitte.",
+      "sampleSentenceEnglish": "A coffee, please.",
+      "hint": "Versatile word meaning both 'please' when requesting and 'you are welcome' when responding to 'danke'.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_entschuldigung",
+      "german": "Entschuldigung",
+      "english": "Excuse me / Sorry",
+      "partOfSpeech": "phrase",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Entschuldigungen",
+      "sampleSentenceGerman": "Entschuldigung, wo ist der Ausgang?",
+      "sampleSentenceEnglish": "Excuse me, where is the exit?",
+      "hint": "Essential polite phrase to attract attention or apologize.",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_wie_gehts",
+      "german": "Wie geht es Ihnen?",
+      "english": "How are you? (formal)",
+      "partOfSpeech": "phrase",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Guten Tag, Herr Becker. Wie geht es Ihnen?",
+      "sampleSentenceEnglish": "Good day, Mr. Becker. How are you?",
+      "hint": "Uses the Dativ pronoun 'Ihnen' for formal address ('Sie').",
+      "theme": "greetings",
+      "category": "greetings"
+    },
+    {
+      "id": "vocab_pass",
+      "german": "der Reisepass",
+      "english": "passport",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Reisepässe",
+      "sampleSentenceGerman": "Hier ist mein Reisepass.",
+      "sampleSentenceEnglish": "Here is my passport.",
+      "hint": "Masculine noun ('der'). Compound word: Reise (travel) + Pass (pass).",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_gepaeck",
+      "german": "das Gepäck",
+      "english": "luggage / baggage",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "article": "das",
+      "plural": "die Gepäckstücke",
+      "sampleSentenceGerman": "Haben Sie Gepäck dabei?",
+      "sampleSentenceEnglish": "Do you have luggage with you?",
+      "hint": "Neuter collective noun ('das').",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_zoll",
+      "german": "der Zoll",
+      "english": "customs",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Zölle",
+      "sampleSentenceGerman": "Ich muss durch den Zoll gehen.",
+      "sampleSentenceEnglish": "I have to go through customs.",
+      "hint": "Masculine noun ('der'). In accusative: 'durch den Zoll'.",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_flug",
+      "german": "der Flug",
+      "english": "flight",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Flüge",
+      "sampleSentenceGerman": "Mein Flug nach Frankfurt hatte Verspätung.",
+      "sampleSentenceEnglish": "My flight to Frankfurt was delayed.",
+      "hint": "Masculine noun ('der'). Verb root: fliegen.",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_flughafen",
+      "german": "der Flughafen",
+      "english": "airport",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Flughäfen",
+      "sampleSentenceGerman": "Der Flughafen Frankfurt ist sehr groß.",
+      "sampleSentenceEnglish": "Frankfurt airport is very big.",
+      "hint": "Masculine noun ('der'). Flug (flight) + Hafen (port/harbor).",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_flugzeug",
+      "german": "das Flugzeug",
+      "english": "airplane",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "article": "das",
+      "plural": "die Flugzeuge",
+      "sampleSentenceGerman": "Das Flugzeug landet pünktlich.",
+      "sampleSentenceEnglish": "The airplane lands on time.",
+      "hint": "Neuter noun ('das'). Flug (flight) + Zeug (tool/thing).",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_ticket",
+      "german": "das Ticket",
+      "english": "ticket",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "article": "das",
+      "plural": "die Tickets",
+      "sampleSentenceGerman": "Zeigen Sie mir bitte Ihr Ticket.",
+      "sampleSentenceEnglish": "Please show me your ticket.",
+      "hint": "Neuter noun ('das'). Synonym: 'die Fahrkarte' or 'die Flugkarte'.",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_koffer",
+      "german": "der Koffer",
+      "english": "suitcase",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Koffer",
+      "sampleSentenceGerman": "Ich habe nur einen Koffer.",
+      "sampleSentenceEnglish": "I only have one suitcase.",
+      "hint": "Masculine noun ('der'). Plural remains 'die Koffer'.",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_ankommen",
+      "german": "ankommen",
+      "english": "to arrive",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Wann kommen wir in Berlin an?",
+      "sampleSentenceEnglish": "When do we arrive in Berlin?",
+      "hint": "Separable prefix verb (trennbare Verb): prefix 'an' moves to the end in present tense.",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_verzollen",
+      "german": "verzollen",
+      "english": "to declare (at customs)",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Ich habe nichts zu verzollen.",
+      "sampleSentenceEnglish": "I have nothing to declare.",
+      "hint": "Regular verb. 'etwas zu verzollen haben' = to have something to declare.",
+      "theme": "travel_airport",
+      "category": "travel_airport"
+    },
+    {
+      "id": "vocab_bahnhof",
+      "german": "der Bahnhof",
+      "english": "train station",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Bahnhöfe",
+      "sampleSentenceGerman": "Wo ist der Hauptbahnhof?",
+      "sampleSentenceEnglish": "Where is the main train station?",
+      "hint": "Masculine noun ('der'). Bahn (train) + Hof (station/yard).",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_strasse",
+      "german": "die Straße",
+      "english": "street / road",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Straßen",
+      "sampleSentenceGerman": "Diese Straße führt zum Marktplatz.",
+      "sampleSentenceEnglish": "This street leads to the market square.",
+      "hint": "Feminine noun ('die'). Written with 'ß' in Germany and Austria.",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_kreuzung",
+      "german": "die Kreuzung",
+      "english": "intersection / crossroads",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Kreuzungen",
+      "sampleSentenceGerman": "Biegen Sie an der nächsten Kreuzung ab.",
+      "sampleSentenceEnglish": "Turn at the next intersection.",
+      "hint": "Feminine noun ('die'). Nouns ending in '-ung' are always feminine.",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_ampel",
+      "german": "die Ampel",
+      "english": "traffic light",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Ampeln",
+      "sampleSentenceGerman": "Warten Sie an der roten Ampel.",
+      "sampleSentenceEnglish": "Wait at the red traffic light.",
+      "hint": "Feminine noun ('die').",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_museum",
+      "german": "das Museum",
+      "english": "museum",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "article": "das",
+      "plural": "die Museen",
+      "sampleSentenceGerman": "Das Museum ist heute geöffnet.",
+      "sampleSentenceEnglish": "The museum is open today.",
+      "hint": "Neuter noun ('das'). Irregular plural: 'die Museen'.",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_kirche",
+      "german": "die Kirche",
+      "english": "church",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Kirchen",
+      "sampleSentenceGerman": "Die alte Kirche steht im Zentrum.",
+      "sampleSentenceEnglish": "The old church stands in the center.",
+      "hint": "Feminine noun ('die').",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_hotel",
+      "german": "das Hotel",
+      "english": "hotel",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "article": "das",
+      "plural": "die Hotels",
+      "sampleSentenceGerman": "Ich suche ein günstiges Hotel.",
+      "sampleSentenceEnglish": "I am looking for an affordable hotel.",
+      "hint": "Neuter noun ('das'). Plural with '-s': 'die Hotels'.",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_geradeaus",
+      "german": "geradeaus",
+      "english": "straight ahead",
+      "partOfSpeech": "adverb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Gehen Sie bitte 200 Meter geradeaus.",
+      "sampleSentenceEnglish": "Please walk 200 meters straight ahead.",
+      "hint": "Directional adverb. Commonly combined with 'immer geradeaus' (keep straight).",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_rechts",
+      "german": "rechts",
+      "english": "to the right / right",
+      "partOfSpeech": "adverb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Biegen Sie nach rechts ab.",
+      "sampleSentenceEnglish": "Turn to the right.",
+      "hint": "Directional adverb. 'nach rechts' = to the right.",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_links",
+      "german": "links",
+      "english": "to the left / left",
+      "partOfSpeech": "adverb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Das Rathaus liegt auf der linken Seite.",
+      "sampleSentenceEnglish": "The city hall is on the left side.",
+      "hint": "Directional adverb. 'nach links' = to the left.",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_neben",
+      "german": "neben",
+      "english": "next to / beside",
+      "partOfSpeech": "preposition",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Die Post ist neben der Apotheke.",
+      "sampleSentenceEnglish": "The post office is next to the pharmacy.",
+      "hint": "Two-way preposition (Wechselpräposition). Takes Dativ for location.",
+      "theme": "city_directions",
+      "category": "city_directions"
+    },
+    {
+      "id": "vocab_kaffee",
+      "german": "der Kaffee",
+      "english": "coffee",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Kaffees",
+      "sampleSentenceGerman": "Ich möchte einen Kaffee mit Milch, bitte.",
+      "sampleSentenceEnglish": "I would like a coffee with milk, please.",
+      "hint": "Masculine noun ('der'). In accusative: 'einen Kaffee'.",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_tee",
+      "german": "der Tee",
+      "english": "tea",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Tees",
+      "sampleSentenceGerman": "Ein heißer schwarzer Tee, bitte.",
+      "sampleSentenceEnglish": "A hot black tea, please.",
+      "hint": "Masculine noun ('der').",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_wasser",
+      "german": "das Wasser",
+      "english": "water",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "article": "das",
+      "plural": "die Wässer",
+      "sampleSentenceGerman": "Ein Glas stilles Wasser, bitte.",
+      "sampleSentenceEnglish": "A glass of still water, please.",
+      "hint": "Neuter noun ('das'). 'Wasser mit/ohne Kohlensäure' = sparkling/still water.",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_kuchen",
+      "german": "der Kuchen",
+      "english": "cake",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Kuchen",
+      "sampleSentenceGerman": "Ein Stück Apfelkuchen schmeckt wunderbar.",
+      "sampleSentenceEnglish": "A piece of apple cake tastes wonderful.",
+      "hint": "Masculine noun ('der'). Plural remains 'die Kuchen'.",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_milch",
+      "german": "die Milch",
+      "english": "milk",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": null,
+      "sampleSentenceGerman": "Trinken Sie Kaffee mit Milch oder schwarz?",
+      "sampleSentenceEnglish": "Do you drink coffee with milk or black?",
+      "hint": "Feminine noun ('die'). Uncountable in daily speech.",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_zucker",
+      "german": "der Zucker",
+      "english": "sugar",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": null,
+      "sampleSentenceGerman": "Ich nehme zwei Löffel Zucker.",
+      "sampleSentenceEnglish": "I take two spoonfuls of sugar.",
+      "hint": "Masculine noun ('der').",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_speisekarte",
+      "german": "die Speisekarte",
+      "english": "menu",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Speisekarten",
+      "sampleSentenceGerman": "Können wir bitte die Speisekarte haben?",
+      "sampleSentenceEnglish": "Could we please have the menu?",
+      "hint": "Feminine noun ('die'). Speise (meal/food) + Karte (card/map).",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_rechnung",
+      "german": "die Rechnung",
+      "english": "bill / check",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Rechnungen",
+      "sampleSentenceGerman": "Die Rechnung, bitte! Zusammen oder getrennt?",
+      "sampleSentenceEnglish": "The bill, please! Together or separate?",
+      "hint": "Feminine noun ('die'). Endings in '-ung' are always feminine.",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_bestellen",
+      "german": "bestellen",
+      "english": "to order",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Wir möchten gerne bestellen.",
+      "sampleSentenceEnglish": "We would like to order.",
+      "hint": "Regular verb with inseparable prefix 'be-'. Conjugation: bestelle, bestellst, bestellt.",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_zahlen",
+      "german": "zahlen",
+      "english": "to pay",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Ich möchte bitte zahlen.",
+      "sampleSentenceEnglish": "I would like to pay, please.",
+      "hint": "Regular verb. 'Zahlen, bitte!' is the standard phrase to ask for the bill.",
+      "theme": "food_drinks",
+      "category": "food_drinks"
+    },
+    {
+      "id": "vocab_eins",
+      "german": "eins",
+      "english": "one",
+      "partOfSpeech": "number",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Ein Kaffee kostet eins Euro fünfzig.",
+      "sampleSentenceEnglish": "A coffee costs one euro fifty.",
+      "hint": "Counting form: 'eins'. As an article: 'ein / eine / ein'.",
+      "theme": "numbers",
+      "category": "numbers"
+    },
+    {
+      "id": "vocab_zwei",
+      "german": "zwei",
+      "english": "two",
+      "partOfSpeech": "number",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Zwei Brötchen, bitte.",
+      "sampleSentenceEnglish": "Two bread rolls, please.",
+      "hint": "Number 2. Sometimes pronounced 'zwo' on the phone to distinguish from 'drei'.",
+      "theme": "numbers",
+      "category": "numbers"
+    },
+    {
+      "id": "vocab_drei",
+      "german": "drei",
+      "english": "three",
+      "partOfSpeech": "number",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Ich bleibe drei Tage in Hamburg.",
+      "sampleSentenceEnglish": "I am staying three days in Hamburg.",
+      "hint": "Number 3.",
+      "theme": "numbers",
+      "category": "numbers"
+    },
+    {
+      "id": "vocab_vier",
+      "german": "vier",
+      "english": "four",
+      "partOfSpeech": "number",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Der Tisch hat vier Stühle.",
+      "sampleSentenceEnglish": "The table has four chairs.",
+      "hint": "Number 4.",
+      "theme": "numbers",
+      "category": "numbers"
+    },
+    {
+      "id": "vocab_fuenf",
+      "german": "fünf",
+      "english": "five",
+      "partOfSpeech": "number",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Das Ticket kostet fünf Euro.",
+      "sampleSentenceEnglish": "The ticket costs five euros.",
+      "hint": "Number 5. Pronounced with umlaut 'ü'.",
+      "theme": "numbers",
+      "category": "numbers"
+    },
+    {
+      "id": "vocab_zehn",
+      "german": "zehn",
+      "english": "ten",
+      "partOfSpeech": "number",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Es ist zehn Uhr morgens.",
+      "sampleSentenceEnglish": "It is ten o'clock in the morning.",
+      "hint": "Number 10.",
+      "theme": "numbers",
+      "category": "numbers"
+    },
+    {
+      "id": "vocab_sein",
+      "german": "sein",
+      "english": "to be",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Ich bin Student in München.",
+      "sampleSentenceEnglish": "I am a student in Munich.",
+      "hint": "Irregular verb: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+      "theme": "common_verbs",
+      "category": "common_verbs"
+    },
+    {
+      "id": "vocab_haben",
+      "german": "haben",
+      "english": "to have",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Haben Sie einen Reisepass dabei?",
+      "sampleSentenceEnglish": "Do you have a passport with you?",
+      "hint": "Essential verb: ich habe, du hast, er hat, wir haben, ihr habt, sie/Sie haben.",
+      "theme": "common_verbs",
+      "category": "common_verbs"
+    },
+    {
+      "id": "vocab_moechten",
+      "german": "möchten",
+      "english": "would like",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Ich möchte ein Zimmer reservieren.",
+      "sampleSentenceEnglish": "I would like to reserve a room.",
+      "hint": "Polite form of mögen: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten.",
+      "theme": "common_verbs",
+      "category": "common_verbs"
+    },
+    {
+      "id": "vocab_gehen",
+      "german": "gehen",
+      "english": "to go / to walk",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Wir gehen heute ins Museum.",
+      "sampleSentenceEnglish": "We are going to the museum today.",
+      "hint": "Conjugation: ich gehe, du gehst, er geht, wir gehen, ihr geht, sie gehen.",
+      "theme": "common_verbs",
+      "category": "common_verbs"
+    },
+    {
+      "id": "vocab_kommen",
+      "german": "kommen",
+      "english": "to come",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "article": null,
+      "plural": null,
+      "sampleSentenceGerman": "Woher kommen Sie? - Ich komme aus Spanien.",
+      "sampleSentenceEnglish": "Where do you come from? - I come from Spain.",
+      "hint": "Conjugation: ich komme, du kommst, er kommt, wir kommen, ihr kommt, sie kommen.",
+      "theme": "common_verbs",
+      "category": "common_verbs"
+    },
+    {
+      "id": "vocab_bett",
+      "german": "das Bett",
+      "english": "bed",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "article": "das",
+      "plural": "die Betten",
+      "sampleSentenceGerman": "Das Bett ist sehr bequem.",
+      "sampleSentenceEnglish": "The bed is very comfortable.",
+      "hint": "Neuter noun ('das').",
+      "theme": "household_items",
+      "category": "household_items"
+    },
+    {
+      "id": "vocab_schreibtisch",
+      "german": "der Schreibtisch",
+      "english": "desk",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Schreibtische",
+      "sampleSentenceGerman": "Auf dem Schreibtisch liegt ein Buch.",
+      "sampleSentenceEnglish": "A book is lying on the desk.",
+      "hint": "Masculine noun ('der'). Schreiben (to write) + Tisch (table).",
+      "theme": "household_items",
+      "category": "household_items"
+    },
+    {
+      "id": "vocab_stuhl",
+      "german": "der Stuhl",
+      "english": "chair",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "article": "der",
+      "plural": "die Stühle",
+      "sampleSentenceGerman": "Dieser Stuhl ist aus Holz.",
+      "sampleSentenceEnglish": "This chair is made of wood.",
+      "hint": "Masculine noun ('der'). Plural with umlaut: 'die Stühle'.",
+      "theme": "household_items",
+      "category": "household_items"
+    },
+    {
+      "id": "vocab_lampe",
+      "german": "die Lampe",
+      "english": "lamp",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Lampen",
+      "sampleSentenceGerman": "Die Lampe spendet warmes Licht.",
+      "sampleSentenceEnglish": "The lamp provides warm light.",
+      "hint": "Feminine noun ('die').",
+      "theme": "household_items",
+      "category": "household_items"
+    },
+    {
+      "id": "vocab_pflanze",
+      "german": "die Zimmerpflanze",
+      "english": "houseplant",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "article": "die",
+      "plural": "die Zimmerpflanzen",
+      "sampleSentenceGerman": "Die Zimmerpflanze braucht Wasser.",
+      "sampleSentenceEnglish": "The houseplant needs water.",
+      "hint": "Feminine noun ('die'). Zimmer (room) + Pflanze (plant).",
+      "theme": "household_items",
+      "category": "household_items"
+    }
+  ],
+  "grammarCategories": [
+    {
+      "id": "grammar_articles",
+      "title": "Articles & Gender (Nominativ & Akkusativ)",
+      "titleGerman": "Artikel & Geschlecht (Nominativ & Akkusativ)",
+      "description": "Mastery of German gender (masculine, feminine, neuter) and definite (der/die/das), indefinite (ein/eine/ein), and negative (kein/keine/kein) articles across Nominative and Accusative cases.",
+      "rules": {
+        "definiteNominative": { "masculine": "der", "feminine": "die", "neuter": "das", "plural": "die" },
+        "definiteAccusative": { "masculine": "den", "feminine": "die", "neuter": "das", "plural": "die" },
+        "indefiniteNominative": { "masculine": "ein", "feminine": "eine", "neuter": "ein", "plural": null },
+        "indefiniteAccusative": { "masculine": "einen", "feminine": "eine", "neuter": "ein", "plural": null },
+        "keyRule": "In the Accusative case, only the masculine gender changes: der -> den, ein -> einen, kein -> keinen. Feminine, neuter, and plural stay the same as in the Nominative."
+      },
+      "examples": [
+        "Nominativ: Der Kaffee ist heiß. (The coffee is hot.)",
+        "Akkusativ: Ich möchte einen Kaffee. (I would like a coffee.)",
+        "Nominativ: Das Wasser ist kalt. (The water is cold.)",
+        "Akkusativ: Ich trinke das Wasser. (I drink the water.)"
+      ]
+    },
+    {
+      "id": "grammar_conjugation",
+      "title": "Present Tense Verb Conjugation",
+      "titleGerman": "Präsens Konjugation",
+      "description": "Regular present tense endings and essential irregular verbs (sein, haben, sprechen, fahren, möchten).",
+      "rules": {
+        "regularEndings": {
+          "ich": "-e",
+          "du": "-st",
+          "er_sie_es": "-t",
+          "wir": "-en",
+          "ihr": "-t",
+          "sie_Sie": "-en"
+        },
+        "sein": { "ich": "bin", "du": "bist", "er_sie_es": "ist", "wir": "sind", "ihr": "seid", "sie_Sie": "sind" },
+        "haben": { "ich": "habe", "du": "hast", "er_sie_es": "hat", "wir": "haben", "ihr": "habt", "sie_Sie": "haben" }
+      },
+      "examples": [
+        "Ich komme aus Berlin. (I come from Berlin.)",
+        "Du sprichst sehr gut Deutsch. (You speak German very well.)",
+        "Wir sind am Flughafen. (We are at the airport.)"
+      ]
+    },
+    {
+      "id": "grammar_polite_modal",
+      "title": "Polite Requests & Modal Verbs",
+      "titleGerman": "Höfliche Bitten & Modalverben",
+      "description": "Constructing courteous requests using 'möchten', 'hätte gern', and modal verbs (können, müssen) with infinitive bracket structure.",
+      "rules": {
+        "sentenceBracket": "Modal verb / polite verb in position 2, base infinitive verb placed at the very end of the sentence clause.",
+        "moechten": { "ich": "möchte", "du": "möchtest", "er_sie_es": "möchte", "wir": "möchten", "ihr": "möchtet", "sie_Sie": "möchten" },
+        "koennen": { "ich": "kann", "du": "kannst", "er_sie_es": "kann", "wir": "können", "ihr": "könnt", "sie_Sie": "können" }
+      },
+      "examples": [
+        "Ich möchte bitte einen Kaffee bestellen. (I would like to order a coffee, please.)",
+        "Können Sie mir helfen? (Can you help me?)",
+        "Ich hätte gerne die Rechnung. (I would gladly have the bill.)"
+      ]
+    },
+    {
+      "id": "grammar_prepositions",
+      "title": "Prepositions of Place & Direction",
+      "titleGerman": "Lokale Präpositionen & Richtungsangaben",
+      "description": "Directional and locational prepositions indicating where something is or where someone is going.",
+      "rules": {
+        "direction": "nach (cities/countries without article), zu/zum/zur (+ Dativ), in/ins (+ Akkusativ for movement)",
+        "location": "in/im (+ Dativ), an/am (+ Dativ), neben (+ Dativ), gegenüber von (+ Dativ)"
+      },
+      "examples": [
+        "Ich fahre nach Berlin. (I travel to Berlin.)",
+        "Gehen Sie zum Bahnhof. (Go to the train station.)",
+        "Das Museum ist neben der Kirche. (The museum is next to the church.)"
+      ]
+    },
+    {
+      "id": "grammar_w_fragen",
+      "title": "W-Questions & Word Order",
+      "titleGerman": "W-Fragen & Satzbau",
+      "description": "Forming questions using question words (W-Wörter) and following the Verb-Second (V2) rule in German main clauses.",
+      "rules": {
+        "wWords": {
+          "wo": "where (location)",
+          "wohin": "where to (direction)",
+          "woher": "where from (origin)",
+          "was": "what",
+          "wer": "who",
+          "wie": "how",
+          "wie_viel": "how much",
+          "wann": "when"
+        },
+        "v2Rule": "In standard statements and W-questions, the conjugated verb MUST occupy position 2."
+      },
+      "examples": [
+        "Wo ist der Bahnhof? (Where is the train station?)",
+        "Woher kommen Sie? (Where do you come from?)",
+        "Wie viel kostet das? (How much does that cost?)"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "airport_customs",
+      "alias": "scenario_airport",
+      "title": "Airport Customs",
+      "titleGerman": "Flughafenzoll",
+      "theme": "travel_airport",
+      "difficulty": 1,
+      "description": "You have just landed at Frankfurt International Airport. Answer officer Herr Schmidt's inspection questions clearly and politely to pass through border control.",
+      "npc": {
+        "name": "Herr Schmidt",
+        "title": "Customs Officer",
+        "titleGerman": "Der Zollbeamte",
+        "avatar": "👮",
+        "greeting": "Guten Tag! Zeigen Sie mir bitte Ihren Reisepass.",
+        "introDialogue": "Willkommen am Flughafen Frankfurt. Bitte treten Sie vor zur Pass- und Zollkontrolle.",
+        "defeatDialogue": "Das war leider nicht verständlich. Bitte treten Sie zur Seite für eine eingehendere Überprüfung.",
+        "victoryDialogue": "Vielen Dank! Ihre Angaben sind vollständig und korrekt. Herzlich willkommen in Deutschland!"
+      },
+      "dialogue": [
+        "Willkommen in Frankfurt. Haben Sie Ihren Pass dabei?",
+        "Was ist der Zweck Ihrer Reise nach Deutschland?",
+        "Haben Sie zollpflichtige Waren in Ihrem Gepäck?",
+        "Alles in bester Ordnung. Gute Weiterreise!"
+      ],
+      "questions": [
+        {
+          "id": "q_airport_1",
+          "scenarioId": "airport_customs",
+          "type": "multiple_choice",
+          "npcDialogue": "Guten Tag! Zeigen Sie mir bitte Ihren Pass.",
+          "prompt": "How do you politely present your passport to the customs officer?",
+          "options": [
+            "Hier ist mein Reisepass.",
+            "Wo ist die Toilette?",
+            "Ich habe kein Gepäck.",
+            "Das kostet zehn Euro."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Hier ist mein Reisepass.",
+          "feedback": {
+            "correct": "Sehr gut! 'Hier ist mein Reisepass' ist höflich und genau die richtige Antwort.",
+            "incorrect": "Nicht ganz. 'Hier ist mein Reisepass' bedeutet 'Here is my passport'."
+          },
+          "explanation": "'Hier ist mein Reisepass' means 'Here is my passport'. 'Reisepass' is a masculine noun (der Reisepass).",
+          "difficulty": 1,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_pass"
+        },
+        {
+          "id": "q_airport_2",
+          "scenarioId": "airport_customs",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Haben Sie etwas zu verzollen?",
+          "prompt": "Complete the sentence to say 'I have nothing to declare': 'Nein, ich habe ______ anzumelden.'",
+          "options": [
+            "nichts",
+            "alles",
+            "kein",
+            "etwas"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "nichts",
+          "feedback": {
+            "correct": "Ausgezeichnet! 'nichts' bedeutet 'nothing'.",
+            "incorrect": "Falsch. Das passende Wort für 'nothing' ist 'nichts'."
+          },
+          "explanation": "'nichts' is an indefinite pronoun meaning 'nothing'. 'Ich habe nichts anzumelden' = 'I have nothing to declare'.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_zoll"
+        },
+        {
+          "id": "q_airport_3",
+          "scenarioId": "airport_customs",
+          "type": "multiple_choice",
+          "npcDialogue": "Wie lange bleiben Sie in Deutschland?",
+          "prompt": "The officer asks how long you are staying. Choose the appropriate response for 'I am staying for two weeks':",
+          "options": [
+            "Ich bleibe zwei Wochen.",
+            "Ich fahre nach Hause.",
+            "Ich bin gestern angekommen.",
+            "Mein Name ist Alex."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich bleibe zwei Wochen.",
+          "feedback": {
+            "correct": "Richtig! 'Ich bleibe zwei Wochen' beantwortet die Frage präzise.",
+            "incorrect": "Leider falsch. 'Ich bleibe zwei Wochen' heißt 'I am staying two weeks'."
+          },
+          "explanation": "'Ich bleibe zwei Wochen' uses the regular present tense of 'bleiben' (ich bleibe) with duration in the accusative.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_conjugation",
+          "vocabRefId": "vocab_zwei"
+        },
+        {
+          "id": "q_airport_4",
+          "scenarioId": "airport_customs",
+          "type": "multiple_choice",
+          "npcDialogue": "Woher kommen Sie?",
+          "prompt": "The officer asks 'Woher kommen Sie?'. What is he asking?",
+          "options": [
+            "Where do you come from?",
+            "Where are you going?",
+            "Where is your luggage?",
+            "What is your profession?"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Where do you come from?",
+          "feedback": {
+            "correct": "Perfekt! 'Woher' fragt nach der Herkunft (origin).",
+            "incorrect": "Nicht richtig. 'Woher' bedeutet 'Where from'."
+          },
+          "explanation": "'Woher' is the question word for origin ('where from'). It pairs with the preposition 'aus' (e.g. 'Ich komme aus Kanada').",
+          "difficulty": 1,
+          "grammarCategory": "grammar_w_fragen",
+          "vocabRefId": "vocab_kommen"
+        },
+        {
+          "id": "q_airport_5",
+          "scenarioId": "airport_customs",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Haben Sie einen Koffer oder Handgepäck?",
+          "prompt": "Fill in the correct accusative article: 'Ich habe ______ großen Koffer.' (der Koffer)",
+          "options": [
+            "einen",
+            "ein",
+            "eine",
+            "einem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "einen",
+          "feedback": {
+            "correct": "Sehr gut! 'Koffer' ist maskulin, daher Akkusativ 'einen'.",
+            "incorrect": "Falsch. Maskuline Nomen verlangen im Akkusativ 'einen'."
+          },
+          "explanation": "'der Koffer' is masculine. The verb 'haben' takes an accusative direct object, changing 'ein' into 'einen'.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_koffer"
+        },
+        {
+          "id": "q_airport_6",
+          "scenarioId": "airport_customs",
+          "type": "multiple_choice",
+          "npcDialogue": "Reisen Sie geschäftlich oder privat?",
+          "prompt": "Choose the best answer to say 'I am traveling for vacation (privately)':",
+          "options": [
+            "Ich mache hier Urlaub.",
+            "Ich arbeite bei der Polizei.",
+            "Ich habe keine Fahrkarte.",
+            "Das Flugzeug fliegt nach Rom."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich mache hier Urlaub.",
+          "feedback": {
+            "correct": "Klasse! 'Urlaub machen' bedeutet 'to go on vacation'.",
+            "incorrect": "Falsch. 'Ich mache hier Urlaub' heißt 'I am on vacation here'."
+          },
+          "explanation": "'Ich mache hier Urlaub' means 'I am vacationing here'. 'Der Urlaub' is vacation/holiday.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_conjugation",
+          "vocabRefId": "vocab_reisen"
+        },
+        {
+          "id": "q_airport_7",
+          "scenarioId": "airport_customs",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Wo wohnen Sie in Deutschland?",
+          "prompt": "Complete the sentence with the correct preposition and article: 'Ich wohne ______ Hotel Maritim.'",
+          "options": [
+            "im",
+            "am",
+            "zum",
+            "nach"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "im",
+          "feedback": {
+            "correct": "Genau! 'im' ist die Kurzform von 'in dem' (Dativ neutral).",
+            "incorrect": "Leider falsch. Bei 'das Hotel' mit Dativ-Ort nutzt man 'im' (in dem)."
+          },
+          "explanation": "'das Hotel' is neuter. Answering 'Wo?' (where) requires Dativ: in + dem = 'im'.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_hotel"
+        },
+        {
+          "id": "q_airport_8",
+          "scenarioId": "airport_customs",
+          "type": "multiple_choice",
+          "npcDialogue": "Öffnen Sie bitte das Gepäck.",
+          "prompt": "What does the officer ask you to do?",
+          "options": [
+            "Please open your luggage.",
+            "Please show your return ticket.",
+            "Please carry this bag.",
+            "Please leave the airport immediately."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Please open your luggage.",
+          "feedback": {
+            "correct": "Richtig! 'Öffnen Sie bitte das Gepäck' ist eine höfliche Aufforderung.",
+            "incorrect": "Falsch. 'öffnen' bedeutet 'to open' und 'das Gepäck' bedeutet 'luggage'."
+          },
+          "explanation": "'Öffnen Sie bitte das Gepäck' is an imperative formal request. 'öffnen' = to open; 'das Gepäck' = luggage.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_polite_modal",
+          "vocabRefId": "vocab_gepaeck"
+        },
+        {
+          "id": "q_airport_9",
+          "scenarioId": "airport_customs",
+          "type": "multiple_choice",
+          "npcDialogue": "Sprechen Sie Deutsch oder Englisch?",
+          "prompt": "How do you reply 'I speak a little German'?",
+          "options": [
+            "Ich spreche ein bisschen Deutsch.",
+            "Ich bin kein Deutscher.",
+            "Ich verstehe alles perfekt.",
+            "Sprechen Sie bitte nicht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich spreche ein bisschen Deutsch.",
+          "feedback": {
+            "correct": "Wunderbar! 'ein bisschen' bedeutet 'a little bit'.",
+            "incorrect": "Falsch. 'Ich spreche ein bisschen Deutsch' ist die passende Redewendung."
+          },
+          "explanation": "'Ich spreche ein bisschen Deutsch' uses the 1st person singular form 'spreche' and the phrase 'ein bisschen' (a little bit).",
+          "difficulty": 1,
+          "grammarCategory": "grammar_conjugation",
+          "vocabRefId": "vocab_sein"
+        },
+        {
+          "id": "q_airport_10",
+          "scenarioId": "airport_customs",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Haben Sie Zigaretten oder Alkohol dabei?",
+          "prompt": "Complete: 'Nein, ich habe ______ Alkohol und keine Zigaretten.' (der Alkohol)",
+          "options": [
+            "keinen",
+            "kein",
+            "keine",
+            "nicht"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "keinen",
+          "feedback": {
+            "correct": "Exzellent! 'der Alkohol' ist maskulin, daher Akkusativ 'keinen'.",
+            "incorrect": "Nicht richtig. Maskuline Nomen im Akkusativ erhalten 'keinen'."
+          },
+          "explanation": "'der Alkohol' is masculine. In the accusative case with negation, 'kein' becomes 'keinen'.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_zoll"
+        }
+      ]
+    },
+    {
+      "id": "finding_directions",
+      "alias": "scenario_directions",
+      "title": "Finding Directions",
+      "titleGerman": "Nach dem Weg fragen",
+      "theme": "city_directions",
+      "difficulty": 2,
+      "description": "You are exploring a historic German city center and trying to locate the main train station and museum. Ask local resident Frau Weber for directions and understand her navigational instructions.",
+      "npc": {
+        "name": "Frau Weber",
+        "title": "Local Passerby",
+        "titleGerman": "Die Einheimische",
+        "avatar": "👵",
+        "greeting": "Hallo! Kann ich Ihnen helfen? Suchen Sie etwas?",
+        "introDialogue": "Die Altstadt hat viele kleine Gassen. Was möchten Sie finden?",
+        "defeatDialogue": "Entschuldigung, ich verstehe Sie nicht ganz. Fragen Sie vielleicht drüben am Informationsstand.",
+        "victoryDialogue": "Genau richtig! Jetzt kennen Sie den Weg ganz sicher. Viel Spaß in unserer Stadt!"
+      },
+      "dialogue": [
+        "Entschuldigen Sie, kennen Sie sich hier aus?",
+        "Der Hauptbahnhof ist gar nicht weit von hier.",
+        "Gehen Sie zuerst an der Kirche vorbei.",
+        "Dort drüben sehen Sie schon das große Schild!"
+      ],
+      "questions": [
+        {
+          "id": "q_directions_1",
+          "scenarioId": "finding_directions",
+          "type": "multiple_choice",
+          "npcDialogue": "Hallo! Kann ich Ihnen helfen?",
+          "prompt": "How do you politely ask 'Excuse me, where is the train station?'",
+          "options": [
+            "Entschuldigung, wo ist der Bahnhof?",
+            "Guten Tag, ich möchte einen Kaffee.",
+            "Wie viel kostet die Fahrkarte?",
+            "Der Bahnhof ist sehr groß."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Entschuldigung, wo ist der Bahnhof?",
+          "feedback": {
+            "correct": "Sehr gut! 'Entschuldigung, wo ist der Bahnhof?' ist die perfekte Höflichkeitsform.",
+            "incorrect": "Falsch. Um nach dem Weg zum Bahnhof zu fragen, nutzt man 'Wo ist der Bahnhof?'."
+          },
+          "explanation": "'Entschuldigung, wo ist der Bahnhof?' combines the polite opener with the W-question 'Wo ist...?' and masculine subject 'der Bahnhof'.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_w_fragen",
+          "vocabRefId": "vocab_bahnhof"
+        },
+        {
+          "id": "q_directions_2",
+          "scenarioId": "finding_directions",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Gehen Sie zuerst geradeaus und biegen Sie dann _____ ab.",
+          "prompt": "Complete the navigation instruction to say 'turn right': 'biegen Sie dann ______ ab.'",
+          "options": [
+            "rechts",
+            "gestern",
+            "immer",
+            "oben"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "rechts",
+          "feedback": {
+            "correct": "Ausgezeichnet! 'rechts abbiegen' bedeutet 'to turn right'.",
+            "incorrect": "Leider nicht. 'rechts' bedeutet 'right'."
+          },
+          "explanation": "'rechts' is the adverb for 'right'. 'Rechts abbiegen' is the standard separable phrase for 'to turn right'.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_rechts"
+        },
+        {
+          "id": "q_directions_3",
+          "scenarioId": "finding_directions",
+          "type": "translation",
+          "npcDialogue": "Das Museum ist neben der Kirche.",
+          "prompt": "What does Frau Weber's sentence mean in English?",
+          "options": [
+            "The museum is next to the church.",
+            "The museum is inside the church.",
+            "The church is behind the museum.",
+            "The museum is far from the church."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "The museum is next to the church.",
+          "feedback": {
+            "correct": "Genau richtig! 'neben' bedeutet 'next to' oder 'beside'.",
+            "incorrect": "Falsch. 'neben' heißt 'next to'."
+          },
+          "explanation": "'neben' is a Dative location preposition meaning 'next to' or 'beside'. 'die Kirche' becomes 'der Kirche' in Dativ.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_museum"
+        },
+        {
+          "id": "q_directions_4",
+          "scenarioId": "finding_directions",
+          "type": "multiple_choice",
+          "npcDialogue": "Wie komme ich am besten zur Post?",
+          "prompt": "Frau Weber gives instructions: 'Gehen Sie immer geradeaus bis zur Ampel.' What does she instruct?",
+          "options": [
+            "Go straight ahead until the traffic light.",
+            "Turn left before the pharmacy.",
+            "Take the bus to the post office.",
+            "Wait at the red stop sign."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Go straight ahead until the traffic light.",
+          "feedback": {
+            "correct": "Perfekt! 'geradeaus' = straight ahead, 'die Ampel' = traffic light.",
+            "incorrect": "Nicht ganz. 'immer geradeaus bis zur Ampel' = straight ahead until the traffic light."
+          },
+          "explanation": "'geradeaus' means 'straight ahead' and 'die Ampel' is 'traffic light'. 'bis zur' = up until / as far as.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_geradeaus"
+        },
+        {
+          "id": "q_directions_5",
+          "scenarioId": "finding_directions",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Suchen Sie das Hotel Sonne?",
+          "prompt": "Fill in the preposition: 'Das Hotel liegt direkt ______ der Ecke.' (around the corner)",
+          "options": [
+            "um",
+            "über",
+            "ohne",
+            "durch"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "um",
+          "feedback": {
+            "correct": "Sehr gut! 'um die Ecke' ist eine feste deutsche Wendung für 'around the corner'.",
+            "incorrect": "Falsch. 'um die Ecke' bedeutet 'around the corner'."
+          },
+          "explanation": "'um die Ecke' is a common idiomatic phrase meaning 'around the corner'. 'um' takes the accusative case ('die Ecke').",
+          "difficulty": 2,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_strasse"
+        },
+        {
+          "id": "q_directions_6",
+          "scenarioId": "finding_directions",
+          "type": "multiple_choice",
+          "npcDialogue": "Ist es weit zu Fuß?",
+          "prompt": "Frau Weber answers: 'Nein, es dauert nur fünf Minuten.' What does this mean?",
+          "options": [
+            "No, it only takes five minutes.",
+            "Yes, it takes fifty minutes.",
+            "No, you must take a taxi.",
+            "Yes, the train is five minutes late."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "No, it only takes five minutes.",
+          "feedback": {
+            "correct": "Wunderbar! 'dauert nur fünf Minuten' bedeutet 'takes only 5 minutes'.",
+            "incorrect": "Falsch. 'fünf Minuten' = five minutes, 'dauern' = to take / last."
+          },
+          "explanation": "'dauern' is the verb for time duration. 'fünf Minuten' = five minutes.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_conjugation",
+          "vocabRefId": "vocab_fuenf"
+        },
+        {
+          "id": "q_directions_7",
+          "scenarioId": "finding_directions",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Wo ist die Haltestelle?",
+          "prompt": "Complete: 'Die Bushaltestelle ist ______ dem Bahnhof.' (in front of the train station)",
+          "options": [
+            "vor",
+            "hinter",
+            "unter",
+            "über"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "vor",
+          "feedback": {
+            "correct": "Richtig! 'vor dem Bahnhof' bedeutet 'in front of the train station'.",
+            "incorrect": "Leider falsch. 'vor' bedeutet 'in front of'."
+          },
+          "explanation": "'vor' is a preposition meaning 'in front of'. In Dative: vor + dem Bahnhof.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_bahnhof"
+        },
+        {
+          "id": "q_directions_8",
+          "scenarioId": "finding_directions",
+          "type": "multiple_choice",
+          "npcDialogue": "Gibt es hier in der Nähe eine Bank?",
+          "prompt": "How do you ask 'Is there a pharmacy nearby?'",
+          "options": [
+            "Gibt es hier eine Apotheke in der Nähe?",
+            "Wo kaufe ich einen Kaffee?",
+            "Wie heißt dieses Hotel?",
+            "Die Apotheke ist geschlossen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Gibt es hier eine Apotheke in der Nähe?",
+          "feedback": {
+            "correct": "Ausgezeichnet! 'Gibt es...' bedeutet 'Is there / Are there...'.",
+            "incorrect": "Falsch. 'Gibt es hier... in der Nähe?' ist das deutsche Äquivalent zu 'Is there... nearby?'."
+          },
+          "explanation": "'Es gibt' (there is/are) takes the accusative case ('eine Apotheke'). 'In der Nähe' means 'nearby'.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_neben"
+        },
+        {
+          "id": "q_directions_9",
+          "scenarioId": "finding_directions",
+          "type": "multiple_choice",
+          "npcDialogue": "Biegen Sie nach links in die Hauptstraße ein.",
+          "prompt": "Which direction should you turn?",
+          "options": [
+            "To the left",
+            "To the right",
+            "Straight ahead",
+            "Turn around"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "To the left",
+          "feedback": {
+            "correct": "Perfekt! 'links' bedeutet 'left'.",
+            "incorrect": "Falsch. 'links' = left, 'rechts' = right."
+          },
+          "explanation": "'nach links' indicates movement to the left.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_links"
+        },
+        {
+          "id": "q_directions_10",
+          "scenarioId": "finding_directions",
+          "type": "multiple_choice",
+          "npcDialogue": "Vielen Dank für Ihre Hilfe!",
+          "prompt": "How does Frau Weber politely respond to 'Danke schön'?",
+          "options": [
+            "Gern geschehen! Schönen Tag noch!",
+            "Ich habe keine Zeit.",
+            "Nein, danke.",
+            "Wo wohnen Sie?"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Gern geschehen! Schönen Tag noch!",
+          "feedback": {
+            "correct": "Sehr gut! 'Gern geschehen' bedeutet 'You're welcome / My pleasure'.",
+            "incorrect": "Falsch. Die klassische höfliche Erwiderung ist 'Gern geschehen!'."
+          },
+          "explanation": "'Gern geschehen!' is the standard polite German formula for 'You're welcome / Gladly done'.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_polite_modal",
+          "vocabRefId": "vocab_bitte"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "alias": "scenario_cafe",
+      "title": "In the Café",
+      "titleGerman": "Im Café",
+      "theme": "food_drinks",
+      "difficulty": 2,
+      "description": "You are relaxing at Café Sonnenschein in Berlin. Order warm beverages, delicious pastries, ask for the bill, and pay the waiter Lukas.",
+      "npc": {
+        "name": "Lukas",
+        "title": "Cafe Waiter",
+        "titleGerman": "Der Kellner",
+        "avatar": "🧑‍🍳",
+        "greeting": "Hallo und herzlich willkommen im Café Sonnenschein! Was darf es sein?",
+        "introDialogue": "Wir haben heute frischen Apfelkuchen und hervorragenden Kaffee. Haben Sie schon gewählt?",
+        "defeatDialogue": "Oje, das habe ich leider akustisch nicht ganz verstanden. Bitte schauen Sie noch einmal in die Karte.",
+        "victoryDialogue": "Ausgezeichnete Wahl! Ich bringe Ihre Bestellung sofort an Ihren Tisch. Guten Appetit!"
+      },
+      "dialogue": [
+        "Guten Tag! Haben Sie einen Tisch für eine Person?",
+        "Hier ist unsere Speisekarte.",
+        "Möchten Sie etwas trinken oder auch eine Kleinigkeit essen?",
+        "Das macht zusammen 7 Euro 80, bitte."
+      ],
+      "questions": [
+        {
+          "id": "q_cafe_1",
+          "scenarioId": "cafe",
+          "type": "multiple_choice",
+          "npcDialogue": "Hallo! Was darf es sein?",
+          "prompt": "How do you politely order 'I would like a coffee with milk, please'?",
+          "options": [
+            "Ich möchte einen Kaffee mit Milch, bitte.",
+            "Ich habe einen Kaffee.",
+            "Der Kaffee ist heiß.",
+            "Ich trinke kein Wasser."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich möchte einen Kaffee mit Milch, bitte.",
+          "feedback": {
+            "correct": "Hervorragend! 'Ich möchte einen Kaffee...' ist höflich und grammatikalisch einwandfrei.",
+            "incorrect": "Falsch. Die höfliche Bestellform lautet 'Ich möchte einen Kaffee mit Milch, bitte.'"
+          },
+          "explanation": "'Ich möchte' (I would like) takes an accusative masculine object: 'einen Kaffee'. 'mit Milch' uses the dative with 'mit'.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_polite_modal",
+          "vocabRefId": "vocab_kaffee"
+        },
+        {
+          "id": "q_cafe_2",
+          "scenarioId": "cafe",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Möchten Sie auch etwas zu essen?",
+          "prompt": "Fill in the indefinite article for 'a piece of cake': 'Ja, ich möchte ______ Stück Kuchen, bitte.' (das Stück)",
+          "options": [
+            "ein",
+            "einen",
+            "eine",
+            "einem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ein",
+          "feedback": {
+            "correct": "Genau! 'das Stück' ist ein neutrales Nomen, daher im Akkusativ 'ein'.",
+            "incorrect": "Leider falsch. Neutrale Nomen behalten im Akkusativ 'ein'."
+          },
+          "explanation": "'das Stück' is neuter. In both Nominative and Accusative cases, neuter indefinite article remains 'ein'.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_kuchen"
+        },
+        {
+          "id": "q_cafe_3",
+          "scenarioId": "cafe",
+          "type": "multiple_choice",
+          "npcDialogue": "Das macht zusammen 6 Euro 50.",
+          "prompt": "How do you ask 'Can I pay by card?'",
+          "options": [
+            "Kann ich mit Karte zahlen?",
+            "Wo ist die Speisekarte?",
+            "Ich möchte noch einen Kuchen.",
+            "Haben Sie keine Rechnung?"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Kann ich mit Karte zahlen?",
+          "feedback": {
+            "correct": "Sehr gut! 'Kann ich mit Karte zahlen?' ist genau richtig.",
+            "incorrect": "Falsch. 'Kann ich mit Karte zahlen?' bedeutet 'Can I pay by card?'."
+          },
+          "explanation": "'können' (modal verb) + 'mit Karte zahlen' (pay by card). The modal verb is in position 1 for yes/no questions, infinitive 'zahlen' at the end.",
+          "difficulty": 2,
+          "grammarCategory": "grammar_polite_modal",
+          "vocabRefId": "vocab_zahlen"
+        },
+        {
+          "id": "q_cafe_4",
+          "scenarioId": "cafe",
+          "type": "multiple_choice",
+          "npcDialogue": "Trinken Sie Ihren Tee mit Zucker oder Zitrone?",
+          "prompt": "Choose the response meaning 'With sugar and without lemon':",
+          "options": [
+            "Mit Zucker und ohne Zitrone, bitte.",
+            "Ich möchte lieber ein Bier.",
+            "Der Tee ist nicht süß.",
+            "Bringen Sie mir Wasser."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Mit Zucker und ohne Zitrone, bitte.",
+          "feedback": {
+            "correct": "Perfekt! 'mit' = with (Dativ), 'ohne' = without (Akkusativ).",
+            "incorrect": "Falsch. 'Mit Zucker und ohne Zitrone' heißt 'With sugar and without lemon'."
+          },
+          "explanation": "'mit' is a dative preposition ('with'), 'ohne' is an accusative preposition ('without').",
+          "difficulty": 1,
+          "grammarCategory": "grammar_prepositions",
+          "vocabRefId": "vocab_zucker"
+        },
+        {
+          "id": "q_cafe_5",
+          "scenarioId": "cafe",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Möchten Sie noch etwas bestellen?",
+          "prompt": "Complete to ask for the bill: 'Wir möchten bitte ______.' (to pay)",
+          "options": [
+            "zahlen",
+            "kaufen",
+            "gehen",
+            "nehmen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zahlen",
+          "feedback": {
+            "correct": "Richtig! 'zahlen' ist das Standardverb beim Bezahlen im Restaurant.",
+            "incorrect": "Nicht ganz. 'Wir möchten zahlen' bedeutet 'We would like to pay'."
+          },
+          "explanation": "'zahlen' or 'bezahlen' is the standard verb for paying in a restaurant/cafe setting.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_conjugation",
+          "vocabRefId": "vocab_zahlen"
+        },
+        {
+          "id": "q_cafe_6",
+          "scenarioId": "cafe",
+          "type": "multiple_choice",
+          "npcDialogue": "Zusammen oder getrennt?",
+          "prompt": "Lukas asks 'Zusammen oder getrennt?'. What is he asking?",
+          "options": [
+            "Together or separate bills?",
+            "Inside or outside on the terrace?",
+            "Hot or cold?",
+            "With or without ice?"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Together or separate bills?",
+          "feedback": {
+            "correct": "Sehr gut! 'Zusammen' = on one bill, 'getrennt' = split bill.",
+            "incorrect": "Falsch. 'Zusammen oder getrennt?' fragt nach gemeinsamer oder getrennter Bezahlung."
+          },
+          "explanation": "'zusammen' means 'together (one check)' and 'getrennt' means 'separately (split check)' in German dining culture.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_rechnung"
+        },
+        {
+          "id": "q_cafe_7",
+          "scenarioId": "cafe",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Was kostet das Mineralwasser?",
+          "prompt": "Fill in the verb: 'Das Wasser ______ zwei Euro fünfzig.'",
+          "options": [
+            "kostet",
+            "kostest",
+            "kosten",
+            "koste"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kostet",
+          "feedback": {
+            "correct": "Ausgezeichnet! 'das Wasser' (er/sie/es) verlangt die Endung '-t': 'kostet'.",
+            "incorrect": "Leider falsch. 3. Person Singular von 'kosten' ist 'kostet'."
+          },
+          "explanation": "'das Wasser' is 3rd person singular (es), so the regular present tense verb ending is '-t' -> 'kostet'.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_conjugation",
+          "vocabRefId": "vocab_wasser"
+        },
+        {
+          "id": "q_cafe_8",
+          "scenarioId": "cafe",
+          "type": "multiple_choice",
+          "npcDialogue": "Hat es Ihnen geschmeckt?",
+          "prompt": "How do you reply 'Yes, it was very delicious, thank you!'?",
+          "options": [
+            "Ja, es war sehr lecker, danke!",
+            "Nein, ich habe keinen Hunger.",
+            "Die Speisekarte ist neu.",
+            "Ich möchte noch warten."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ja, es war sehr lecker, danke!",
+          "feedback": {
+            "correct": "Wunderbar! 'sehr lecker' bedeutet 'very delicious'.",
+            "incorrect": "Falsch. 'Ja, es war sehr lecker, danke!' ist die passende Antwort."
+          },
+          "explanation": "'lecker' means 'delicious/tasty'. 'Es war sehr lecker' is the standard compliment to service staff.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_conjugation",
+          "vocabRefId": "vocab_danke"
+        },
+        {
+          "id": "q_cafe_9",
+          "scenarioId": "cafe",
+          "type": "fill_in_the_blank",
+          "npcDialogue": "Bringen Sie mir bitte noch ______ Serviette.",
+          "prompt": "Fill in the accusative feminine article: 'eine Serviette' (die Serviette)",
+          "options": [
+            "eine",
+            "einen",
+            "ein",
+            "einer"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "eine",
+          "feedback": {
+            "correct": "Genau! Feminine Nomen behalten im Akkusativ 'eine'.",
+            "incorrect": "Falsch. Feminine Nomen im Akkusativ nutzen 'eine'."
+          },
+          "explanation": "'die Serviette' is feminine. The accusative feminine indefinite article is 'eine' (identical to nominative).",
+          "difficulty": 2,
+          "grammarCategory": "grammar_articles",
+          "vocabRefId": "vocab_bitte"
+        },
+        {
+          "id": "q_cafe_10",
+          "scenarioId": "cafe",
+          "type": "multiple_choice",
+          "npcDialogue": "Stimmt so!",
+          "prompt": "When handing over money to the waiter, you say 'Stimmt so!'. What does this mean?",
+          "options": [
+            "Keep the change! (The amount is correct)",
+            "The bill is incorrect.",
+            "I need my receipt immediately.",
+            "Please call the manager."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Keep the change! (The amount is correct)",
+          "feedback": {
+            "correct": "Perfekt! 'Stimmt so' bedeutet 'Keep the change'.",
+            "incorrect": "Falsch. 'Stimmt so!' signalisiert dem Kellner, dass er das Restgeld als Trinkgeld behalten kann."
+          },
+          "explanation": "'Stimmt so!' is the quintessential German idiom for telling a server or driver to keep the change as a tip.",
+          "difficulty": 1,
+          "grammarCategory": "grammar_polite_modal",
+          "vocabRefId": "vocab_danke"
+        }
+      ]
+    }
+  ]
+}

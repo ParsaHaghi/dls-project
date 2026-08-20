@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Sensitive Data & Environment Variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+*.id_rsa
+*.id_dsa
+*.keystore
+id_rsa
+id_rsa.pub
+*.token
+*secret*
+*password*
+credentials.json
+auth.json
+service-account*.json
+
+# Agent & AI tool generated artifacts
+.agents/
+.gemini/
+.claude/
+.cursor/
+.antigravity/
+graphify-out/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System & OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# IDE & Editor Settings
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+
+# Temporary & Diagnostics Files
+debug.html
+tmp/
+temp/
+coverage/
+.nyc_output/

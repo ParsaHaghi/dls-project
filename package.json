@@ -1,0 +1,24 @@
+{
+  "name": "german-learning-rpg-mvp",
+  "version": "1.0.0",
+  "description": "An educational life-simulation RPG for learning A1 German through turn-based combat, coin economics, and room customization.",
+  "type": "module",
+  "main": "src/engine/game-engine.js",
+  "scripts": {
+    "start": "node server.js 8080",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "keywords": [
+    "german",
+    "a1",
+    "learning",
+    "rpg",
+    "education",
+    "game"
+  ],
+  "author": "Teamwork Agent System",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

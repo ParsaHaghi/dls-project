@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>German Learning RPG — Sprachheld MVP</title>
+  <meta name="description" content="Lerne Deutsch (A1) mit einem spannenden Rollenspiel und Sprachkämpfen.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏰</text></svg>">
+
+  <!-- Stylesheets with Cache-Bust -->
+  <link rel="stylesheet" href="./styles/main.css?v=2.1">
+  <link rel="stylesheet" href="./styles/map.css?v=2.1">
+  <link rel="stylesheet" href="./styles/combat.css?v=2.1">
+  <link rel="stylesheet" href="./styles/room.css?v=2.1">
+  <link rel="stylesheet" href="./styles/shop.css?v=2.1">
+</head>
+<body>
+  <div id="app">
+    <!-- Top Global Header & Player Status HUD -->
+    <header class="app-header" id="app-header">
+      <div class="header-inner">
+        <div class="brand-section">
+          <span class="brand-logo">🏰</span>
+          <div class="brand-title-group">
+            <h1>Sprachheld: German RPG</h1>
+            <span class="brand-subtitle">A1 Deutsch Lernspiel</span>
+          </div>
+        </div>
+
+        <div class="hud-cluster">
+          <!-- Player Profile & Level Tag -->
+          <div class="hud-player-badge">
+            <span class="hud-level-tag" id="hud-player-level">Stufe 1</span>
+            <span class="hud-player-name" id="hud-player-name">Sprachheld</span>
+          </div>
+
+          <!-- XP Bar -->
+          <div class="hud-hp-cluster">
+            <div class="hud-hp-label">
+              <span>XP</span>
+              <span id="hud-xp-text">0 / 100 XP</span>
+            </div>
+            <div class="hud-track">
+              <div class="hud-fill-hp" id="hud-xp-fill" style="width: 0%; background: linear-gradient(90deg, #6366f1, #38bdf8);"></div>
+            </div>
+          </div>
+
+          <!-- HP Bar Indicator -->
+          <div class="hud-hp-cluster">
+            <div class="hud-hp-label">
+              <span>❤️ LP</span>
+              <span id="hud-hp-text">100 / 100 HP</span>
+            </div>
+            <div class="hud-track">
+              <div class="hud-fill-hp" id="hud-hp-bar" style="width: 100%;"></div>
+            </div>
+          </div>
+
+          <!-- Coins Counter -->
+          <div class="hud-stat-pill stat-coins" id="hud-coins-container" title="Münzen">
+            <span>🪙</span>
+            <span id="hud-coins">50</span>
+          </div>
+
+          <!-- Vocabulary Streak Flame Counter -->
+          <div class="hud-stat-pill stat-streak" id="hud-streak-container" title="Aktuelle Serie">
+            <span>🔥</span>
+            <span id="hud-streak">0</span>
+          </div>
+
+          <!-- Settings Button -->
+          <button class="btn btn-ghost btn-sm" id="btn-settings" title="Einstellungen">
+            ⚙️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="app-nav" id="app-nav">
+      <div class="nav-inner">
+        <button class="nav-tab nav-active" id="nav-hub" data-screen="hub">
+          <span>🏠</span>
+          <span>Startseite (Hub)</span>
+        </button>
+        <button class="nav-tab" id="nav-scenarios" data-screen="scenarios">
+          <span>🗺️</span>
+          <span>Szenarien (Scenarios)</span>
+        </button>
+        <button class="nav-tab" id="nav-room" data-screen="room">
+          <span>🛋️</span>
+          <span>Mein Zimmer (Room)</span>
+        </button>
+        <button class="nav-tab" id="nav-shop" data-screen="shop">
+          <span>🛒</span>
+          <span>Der Laden (Shop)</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Screen View Router -->
+    <main class="app-main" id="main-view">
+      
+      <!-- 1. Hub / Home View -->
+      <section class="screen-view" id="view-hub">
+        <!-- Rendered dynamically by App.renderHub() -->
+      </section>
+
+      <!-- 2. Story Scenarios Selection View -->
+      <section class="screen-view hidden" id="view-scenarios">
+        <!-- Rendered dynamically by App.renderScenarios() -->
+      </section>
+
+      <!-- 3. Combat Arena View -->
+      <section class="screen-view hidden" id="view-combat">
+        <!-- Rendered dynamically by CombatView.render() -->
+      </section>
+
+      <!-- 4. Room Customization View -->
+      <section class="screen-view hidden" id="view-room">
+        <!-- Rendered dynamically by RoomView.render() -->
+      </section>
+
+      <!-- 5. Shop View -->
+      <section class="screen-view hidden" id="view-shop">
+        <!-- Rendered dynamically by ShopView.render() -->
+      </section>
+
+    </main>
+
+    <!-- Global Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Modals & Overlays -->
+    
+    <!-- Victory Modal -->
+    <div class="modal-overlay hidden" id="modal-victory">
+      <div class="modal-box">
+        <div class="modal-trophy-icon">🏆</div>
+        <h2 class="modal-title text-gold">Sieg errungen!</h2>
+        <div class="modal-stars" id="victory-stars">⭐⭐⭐</div>
+        <p class="text-muted mb-3">Du hast den gegnerischen Schild erfolgreich gebrochen!</p>
+
+        <div class="modal-reward-breakdown">
+          <div class="reward-row">
+            <span>Basis-Belohnung:</span>
+            <span id="victory-base-coins">+50</span>
+          </div>
+          <div class="reward-row">
+            <span>Serien-Bonus (Streak):</span>
+            <span id="victory-streak-coins">+15</span>
+          </div>
+          <div class="reward-row">
+            <span>Lebenspunkte-Erhalt:</span>
+            <span id="victory-health-coins">+20</span>
+          </div>
+          <div class="reward-row">
+            <span>Erfahrung (XP):</span>
+            <span id="victory-xp">+100 XP</span>
+          </div>
+          <div class="reward-row total-row">
+            <span>Gesamt-Gewinn:</span>
+            <span id="victory-total-coins">🪙 +85</span>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary btn-block" id="btn-victory-continue">
+            Weiter zu den Szenarien
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Defeat Modal -->
+    <div class="modal-overlay hidden" id="modal-defeat">
+      <div class="modal-box">
+        <div class="modal-trophy-icon">🛡️</div>
+        <h2 class="modal-title" style="color: var(--color-crimson);">Schild verloren</h2>
+        <p class="text-muted mb-3">
+          Übung macht den Meister! Schau dir die Grammatik-Erklärungen an und versuche es erneut.
+        </p>
+
+        <div class="modal-reward-breakdown">
+          <div class="reward-row total-row">
+            <span>Trostpreis:</span>
+            <span id="defeat-consolation-coins">🪙 +10</span>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="btn-defeat-retry">
+            Nochmal versuchen ⚔️
+          </button>
+          <button class="btn btn-outline" id="btn-defeat-hub">
+            Zur Startseite
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal-overlay hidden" id="modal-settings">
+      <div class="modal-box">
+        <h2 class="modal-title">⚙️ Einstellungen</h2>
+        
+        <div class="settings-group">
+          <div class="setting-item">
+            <span>Soundeffekte</span>
+            <button class="btn btn-outline btn-sm" id="setting-toggle-sound">🔊 Sound: An</button>
+          </div>
+          <div class="setting-item">
+            <span>Deutsche Sprachausgabe</span>
+            <button class="btn btn-outline btn-sm" id="setting-toggle-speech">🗣️ Sprachausgabe: An</button>
+          </div>
+          <div class="setting-item" style="border-top: 1px solid var(--border-subtle); padding-top: 1rem;">
+            <span>Spielstand zurücksetzen</span>
+            <button class="btn btn-outline btn-sm" id="btn-reset-game" style="border-color: var(--color-crimson); color: #fca5a5;">
+              Zurücksetzen
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary btn-close-modal">Schließen</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reset Confirmation Modal -->
+    <div class="modal-overlay hidden" id="modal-confirm">
+      <div class="modal-box">
+        <div class="modal-trophy-icon">⚠️</div>
+        <h2 class="modal-title" style="color: var(--color-crimson);">Spielstand löschen?</h2>
+        <p class="text-muted mb-4">
+          Alle gesammelten Münzen, gekauften Möbel und abgeschlossenen Szenarien werden unwiderruflich gelöscht.
+        </p>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="btn-confirm-reset" style="background: var(--color-crimson); color: white;">
+            Ja, alles löschen
+          </button>
+          <button class="btn btn-outline" id="btn-cancel-reset">
+            Abbrechen
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Global Error Logger & Diagnostic Trap -->
+  <script>
+    window.addEventListener('error', function(e) {
+      console.error('GLOBAL RUNTIME ERROR:', e);
+      var errDiv = document.getElementById('debug-error-banner');
+      if (!errDiv) {
+        errDiv = document.createElement('div');
+        errDiv.id = 'debug-error-banner';
+        errDiv.style.cssText = 'position:fixed;top:0;left:0;right:0;background:#dc2626;color:white;padding:12px 20px;font-family:monospace;font-size:14px;z-index:99999;box-shadow:0 4px 12px rgba(0,0,0,0.5);';
+        document.body.prepend(errDiv);
+      }
+      errDiv.innerHTML = '⚠️ <strong>JavaScript Runtime Error:</strong> ' + (e.message || e.error || e) + ' (at ' + (e.filename || '') + ':' + (e.lineno || '') + ')';
+    });
+    window.addEventListener('unhandledrejection', function(e) {
+      console.error('GLOBAL PROMISE REJECTION:', e);
+      var errDiv = document.getElementById('debug-error-banner');
+      if (!errDiv) {
+        errDiv = document.createElement('div');
+        errDiv.id = 'debug-error-banner';
+        errDiv.style.cssText = 'position:fixed;top:0;left:0;right:0;background:#dc2626;color:white;padding:12px 20px;font-family:monospace;font-size:14px;z-index:99999;box-shadow:0 4px 12px rgba(0,0,0,0.5);';
+        document.body.prepend(errDiv);
+      }
+      errDiv.innerHTML = '⚠️ <strong>Promise Rejection Error:</strong> ' + (e.reason ? (e.reason.message || e.reason) : e);
+    });
+  </script>
+
+  <!-- Main ES Module Script with Cache-Bust -->
+  <script type="module" src="./src/ui/app.js?v=2.1"></script>
+</body>
+</html>

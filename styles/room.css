@@ -1,0 +1,428 @@
+/* ==========================================================================
+   German Learning RPG MVP - Room Customization Styles (room.css)
+   ========================================================================== */
+
+.room-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Room Header */
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.room-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.room-subtitle {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+/* 2-Column Layout */
+.room-layout-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Visual Room Stage Wrapper */
+.room-stage-wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.room-stage {
+  min-height: 420px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+  transition: background 0.4s ease;
+}
+
+/* Wall Themes */
+.room-stage.theme-wall_classic_white {
+  background: linear-gradient(180deg, #1e293b 0%, #0f172a 70%);
+}
+
+.room-stage.theme-wall_berlin_brick {
+  background: linear-gradient(180deg, #7c2d12 0%, #451a03 70%);
+  background-image: radial-gradient(#9a3412 15%, transparent 16%);
+  background-size: 30px 30px;
+}
+
+.room-stage.theme-wall_alpine_blue {
+  background: linear-gradient(180deg, #0369a1 0%, #082f49 70%);
+}
+
+.room-stage.theme-wall_forest_green {
+  background: linear-gradient(180deg, #065f46 0%, #022c22 70%);
+}
+
+/* Floor Themes Layer */
+.room-floor-layer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.room-stage.floor-floor_wood_oak .room-floor-layer {
+  background: linear-gradient(180deg, #78350f 0%, #451a03 100%);
+}
+
+.room-stage.floor-floor_cozy_carpet .room-floor-layer {
+  background: linear-gradient(180deg, #be123c 0%, #881337 100%);
+}
+
+.room-stage.floor-floor_checkered_tile .room-floor-layer {
+  background: repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 40px 40px;
+}
+
+/* Wall & Floor Decor Indicators */
+.wall-decor-indicator, .floor-decor-indicator {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+}
+
+.floor-decor-indicator {
+  top: auto;
+  bottom: 1rem;
+}
+
+.room-slot-badge {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--border-subtle);
+  color: var(--color-text-subtle);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+}
+
+.room-slot-badge:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+}
+
+/* Interactive Furniture Slots Grid */
+.room-furniture-grid {
+  position: relative;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.room-slot {
+  position: relative;
+  background: rgba(15, 23, 42, 0.65);
+  border: 2px dashed rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-md);
+  padding: 1rem 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: all var(--transition-fast);
+}
+
+.room-slot:hover {
+  border-color: var(--color-gold);
+  background: rgba(245, 158, 11, 0.1);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-gold);
+}
+
+.room-slot.has-item {
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(30, 41, 59, 0.85);
+}
+
+.slot-visual {
+  font-size: 2.75rem;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.slot-lamp.lamp-lit .slot-visual {
+  filter: drop-shadow(0 0 15px rgba(253, 224, 71, 0.8));
+}
+
+.slot-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* German Gender Article Color Codes (der=blue, die=red, das=green) */
+.article-der {
+  background: rgba(56, 189, 248, 0.25);
+  color: var(--color-blue);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  padding: 0.1rem 0.35rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+}
+
+.article-die {
+  background: rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  padding: 0.1rem 0.35rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+}
+
+.article-das {
+  background: rgba(16, 185, 129, 0.25);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  padding: 0.1rem 0.35rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+}
+
+/* Hover Vocabulary Tooltip */
+.slot-tooltip {
+  position: absolute;
+  bottom: 105%;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  min-width: 150px;
+  box-shadow: var(--shadow-lg);
+  pointer-events: none;
+  opacity: 0;
+  transition: all 0.2s ease;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.room-slot:hover .slot-tooltip {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.tooltip-header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.tooltip-english {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.btn-tooltip-speak {
+  margin-top: 0.25rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-subtle);
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.btn-tooltip-speak:hover {
+  background: var(--color-gold);
+  color: #000;
+}
+
+/* Vocabulary Quick Bar */
+.room-vocab-bar {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.vocab-bar-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.vocab-chips {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.vocab-chip {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border-subtle);
+  color: var(--color-text);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vocab-chip:hover {
+  border-color: var(--color-gold);
+  background: rgba(245, 158, 11, 0.15);
+}
+
+/* Customization Drawer / Sidebar */
+.room-drawer-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+.drawer-header {
+  margin-bottom: 1rem;
+}
+
+.drawer-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.drawer-subtitle {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.drawer-tabs {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.drawer-tab {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.drawer-tab:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--color-text);
+}
+
+.drawer-tab.active {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--color-gold);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.drawer-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.drawer-item-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.75rem;
+  transition: border-color var(--transition-fast);
+}
+
+.drawer-item-card.item-equipped {
+  border-color: rgba(16, 185, 129, 0.4);
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.drawer-item-icon {
+  font-size: 1.75rem;
+}
+
+.drawer-item-details {
+  flex: 1;
+}
+
+.drawer-item-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.drawer-item-sub {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.drawer-item-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  align-items: flex-end;
+}
+
+.drawer-empty {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--color-text-muted);
+}
+
+.drawer-empty-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .room-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
